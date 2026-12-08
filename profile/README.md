@@ -3,7 +3,7 @@
 
   # stackin.io
 
-  **Issue fiscal documents from a single API call.**  
+  **Nota fiscal API: issue NF-e and NFS-e from a single API call.**  
   NFe · NFSe · Multi-tenant · Multi-jurisdiction
 
   [![License](https://img.shields.io/badge/license-MIT-informational?style=flat-square)](https://docs.stackin.io)
@@ -18,6 +18,8 @@
 ---
 
 ## What is stackin?
+
+Stackin is a Brazilian fiscal API: emit *nota fiscal eletrônica* (NF-e for goods, NFS-e for services) with REST, official SDKs, an n8n node and an MCP server for AI assistants. Em português: API de nota fiscal para emitir NF-e e NFS-e, consultar, cancelar e receber eventos por webhook.
 
 Every business selling in Brazil has to issue fiscal documents — and the government side of that (tax
 authorities, digital certificates, XML schemas, city-by-city rules) is a project on its own. Stackin turns
@@ -43,6 +45,19 @@ No certificates to manage, no bureaucracy to learn — that's on us.
 | Kotlin | `stackin-kotlin-sdk` | coming soon |
 
 No SDK for your language yet? The REST API works with any HTTP client — see the [docs](https://docs.stackin.io).
+
+---
+
+## Integrations
+
+- [`n8n-nodes-stackin`](https://github.com/stackin-io/n8n-nodes-stackin) — n8n community node to issue, consult and cancel NF-e and NFS-e, with a trigger for invoice events. Install `n8n-nodes-stackin` from the n8n community nodes screen.
+- [`stackin-mcp-plugin`](https://github.com/stackin-io/stackin-mcp-plugin) — MCP server and plugin to issue nota fiscal (NF-e, NFS-e) from Claude, Claude Code, ChatGPT and Gemini. Docs: [docs.stackin.io/mcp](https://docs.stackin.io/mcp).
+
+---
+
+## Open data
+
+- [`data-source`](https://github.com/stackin-io/data-source) — dados fiscais abertos do Brasil: espelho versionado das publicações oficiais da NF-e (SEFAZ), da NFS-e (ADN nacional), da SVRS, da tabela CEST (Convênio ICMS 142/2018), do CNAE 2.3 (IBGE) e das ocupações do MEI. Entrega [feed Atom](https://raw.githubusercontent.com/stackin-io/data-source/master/data/feed.xml) e [manifest JSON](https://raw.githubusercontent.com/stackin-io/data-source/master/data/manifest.json). Código sob AGPL-3.0.
 
 ---
 
